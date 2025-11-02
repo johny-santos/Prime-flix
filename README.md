@@ -1,70 +1,97 @@
-# Getting Started with Create React App
+🎬 Prime Flix
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um catálogo de filmes desenvolvido em React.js, consumindo a API pública do The Movie Database (TMDB).
+O projeto exibe os filmes mais assistidos, permite visualizar detalhes individuais, assistir trailers e salvar seus favoritos no Local Storage, garantindo que suas escolhas fiquem salvas mesmo após fechar o navegador.
 
-## Available Scripts
+🧩 Funcionalidades:
 
-In the project directory, you can run:
+📺 Listagem dos filmes mais populares da semana
 
-### `npm start`
+🔍 Exibição de detalhes do filme (sinopse, nota e imagem)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🎥 Link direto para o trailer oficial
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+💾 Salvamento de filmes favoritos no Local Storage
 
-### `npm test`
+❌ Opção de excluir filmes salvos
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+⚡ Interface simples, responsiva e intuitiva
 
-### `npm run build`
+🛠️ Tecnologias utilizadas
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+React.js — biblioteca principal
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+React Router DOM — gerenciamento de rotas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Axios — consumo da API do TheMovieDB
 
-### `npm run eject`
+React Toastify — alertas visuais e notificações
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+JavaScript (ES6+)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+CSS3 / Styled Components (opcional, se usar)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🧠 Conceitos aplicados
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Componentização e reuso de código
 
-## Learn More
+Hooks do React (useState, useEffect, useParams, useNavigate)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Armazenamento local com LocalStorage
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Consumo de API REST com Axios
 
-### Code Splitting
+Navegação SPA com React Router v7
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Boas práticas de estruturação de pastas e limpeza de código
 
-### Analyzing the Bundle Size
+🚀 Como executar o projeto
+# Clone o repositório
+git clone https://github.com/johny-santos/Prime-flix
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# Acesse a pasta do projeto
+cd Prime-flix
 
-### Making a Progressive Web App
+# Instale as dependências
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# Inicie o projeto
+npm start
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+O app será aberto em: http://localhost:3000
 
-### Deployment
+🔑 API utilizada
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The Movie Database (TMDB)
 
-### `npm run build` fails to minify
+É necessário criar uma conta gratuita para obter sua API Key, que deve ser configurada no arquivo de conexão da API (api.js).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🖼️ Layout do projeto
+Página inicial
+
+Detalhes do filme
+
+Lista de filmes salvos
+
+(As imagens podem ser substituídas pelas capturas que você enviou.)
+
+💡 Créditos e aprendizado
+
+Projeto desenvolvido durante o curso do Sujeito Programador, com adaptações e melhorias pessoais.
+Uma ótima experiência para praticar React, consumo de APIs e gerenciamento de estado em aplicações modernas.
+
+📜 Licença
+
+Este projeto está sob a licença MIT — sinta-se livre para utilizá-lo e aprimorá-lo.
+
+Fotos da interfaçe:
+principal:
+<img width="1349" height="602" alt="Screenshot 2025-11-02 000129" src="https://github.com/user-attachments/assets/d8ded82e-772c-4cfa-b4f4-bc5337f4a170" />
+Filme:
+<img width="1351" height="592" alt="Screenshot 2025-11-02 000151" src="https://github.com/user-attachments/assets/8f062db2-3234-4e93-a713-e9b4a21bccb7" />
+DetalhesFilme:
+<img width="1167" height="595" alt="Screenshot 2025-11-02 000215" src="https://github.com/user-attachments/assets/7f3a9897-f10d-4bc3-adfd-5ccfe89e7f4d" />
+Página de filmes Salvos:
+<img width="874" height="355" alt="Screenshot 2025-11-02 000300" src="https://github.com/user-attachments/assets/296548bc-7eba-4e1c-bbf1-eed3a1b0a5ab" />
+
